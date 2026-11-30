@@ -9,19 +9,19 @@
     <meta property="og:description" content="Aspiring Computer Scientist with a passion for AI and Data Analytics">
     
     <meta property="og:type" content="profile">
-    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4KICAgICAgICAgICAgPHJlY3Qgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNkMjYyMmEiIHJ4PSIxMiIvPgogICAgICAgICAgICA8dGV4dCB4PSI1MCIgeT0iNzAiIGZvbnQtc2l6ZT0iNjAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+VjwvdGV4dD4KICAgICAgICA8L3N2Zz4=">
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj4KICAgICAgICAgICAgPHJlY3Qgd2lkdGg9IjEwMCIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNlYmNiMDAiIHJ4PSIxMiIvPgogICAgICAgICAgICA8dGV4dCB4PSI1MCIgeT0iNzAiIGZvbnQtc2l6ZT0iNjAiIGZvbnQtd2VpZ2h0PSJib2xkIiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSI+VjwvdGV4dD4KICAgICAgICA8L3N2Zz4=">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <style>
 :root {
-  --paper: #fbf7f0; --card: #ffffff; --ink: #1c1b1a; --muted: #6b6560;
-  --hair: rgba(28,27,26,0.12); --accent: #d2622a; --accent-ink: #ffffff;
-  --accent-soft: rgba(210, 98, 42, 0.1); --highlight: #d2622a;
+  --paper: #f4efe6; --card: #fbf8f2; --ink: #1a1714; --muted: #6a625a;
+  --hair: rgba(26,23,20,0.12); --accent: #ebcb00; --accent-ink: #ffffff;
+  --accent-soft: rgba(235, 203, 0, 0.1); --highlight: #ebcb00;
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { font-family: 'DM Sans', system-ui, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+body { font-family: 'Instrument Sans', system-ui, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.65; -webkit-font-smoothing: antialiased; }
 ::selection { background: var(--accent); color: var(--accent-ink); }
 a { color: inherit; }
 em { font-family: 'Fraunces', serif; font-style: italic; font-weight: 500; }
@@ -30,7 +30,7 @@ em { font-family: 'Fraunces', serif; font-style: italic; font-weight: 500; }
 
 .nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; gap: 1rem; padding: 0.9rem 1.5rem; max-width: 1140px; margin: 0 auto; }
 .nav.scrolled { background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(12px); }
-.nav .logo { font-family: 'Bricolage Grotesque', serif; font-weight: 700; font-size: 1.25rem; text-decoration: none; letter-spacing: -0.01em; }
+.nav .logo { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.25rem; text-decoration: none; letter-spacing: -0.01em; }
 .nav .logo em { color: var(--accent); font-style: normal; }
 .nav .links { display: flex; gap: 0.1rem; list-style: none; flex-wrap: wrap; margin-left: auto; }
 .nav .links a { text-decoration: none; font-size: 0.86rem; font-weight: 500; padding: 0.42rem 0.75rem; border-radius: 999px; color: var(--ink); white-space: nowrap; transition: background .2s; }
@@ -49,9 +49,9 @@ main { max-width: 1140px; margin: 0 auto; padding: 0 1.5rem; }
 .hero-text-first { grid-template-columns: 1fr auto; }
 .hero-meta { margin-bottom: 1.2rem; }
 .hero-meta::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-right: 0.7rem; vertical-align: 1px; }
-.hero-name { font-family: 'Bricolage Grotesque', serif; font-weight: 700; font-size: clamp(3.4rem, 9vw, 6.6rem); line-height: 0.92; letter-spacing: -0.035em; text-transform: uppercase; margin-bottom: 1.4rem; }
+.hero-name { font-family: 'Fraunces', serif; font-weight: 700; font-size: clamp(3.4rem, 9vw, 6.6rem); line-height: 0.92; letter-spacing: -0.035em; text-transform: uppercase; margin-bottom: 1.4rem; }
 .hero-name br + * { color: var(--accent); }
-.hero-name-inline { font-family: 'Bricolage Grotesque', serif; font-weight: 700; font-size: clamp(2.8rem, 6.5vw, 4.6rem); line-height: 1.02; letter-spacing: -0.03em; margin: 0.8rem 0 1.2rem; }
+.hero-name-inline { font-family: 'Fraunces', serif; font-weight: 700; font-size: clamp(2.8rem, 6.5vw, 4.6rem); line-height: 1.02; letter-spacing: -0.03em; margin: 0.8rem 0 1.2rem; }
 .hero-tagline { font-family: 'Fraunces', serif; font-style: italic; font-size: clamp(1.25rem, 2.4vw, 1.7rem); color: var(--accent); line-height: 1.3; max-width: 30ch; margin-bottom: 1.1rem; }
 .hero-bio { font-size: 1.02rem; color: var(--muted); max-width: 52ch; margin-bottom: 1.6rem; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.2rem; }
@@ -74,12 +74,12 @@ main { max-width: 1140px; margin: 0 auto; padding: 0 1.5rem; }
 section { padding: 3.2rem 0; border-top: 1px solid var(--hair); }
 .sec-eyebrow { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--accent); margin-bottom: 0.9rem; }
 .sec-eyebrow::before { content: ""; width: 22px; height: 1.5px; background: var(--accent); }
-.sec-head { font-family: 'Bricolage Grotesque', serif; font-weight: 600; font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.8rem; }
+.sec-head { font-family: 'Fraunces', serif; font-weight: 600; font-size: clamp(1.9rem, 4vw, 2.8rem); line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.8rem; }
 .sec-head em { color: var(--accent); }
 
 .about-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 2.5rem; align-items: start; }
 .about-p { font-size: 1.05rem; color: var(--ink); margin-bottom: 1rem; max-width: 60ch; }
-.about-p:first-child::first-letter { font-family: 'Bricolage Grotesque', serif; font-size: 2.6em; float: left; line-height: 0.85; padding-right: 0.35rem; color: var(--accent); }
+.about-p:first-child::first-letter { font-family: 'Fraunces', serif; font-size: 2.6em; float: left; line-height: 0.85; padding-right: 0.35rem; color: var(--accent); }
 .interests { margin-top: 1.4rem; }
 .chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
 .chip { font-size: 0.78rem; font-weight: 500; padding: 0.32rem 0.7rem; border-radius: 999px; background: var(--card); border: 1px solid var(--hair); color: var(--ink); }
@@ -93,7 +93,7 @@ section { padding: 3.2rem 0; border-top: 1px solid var(--hair); }
 .tl-card { background: var(--card); border: 1px solid var(--hair); border-radius: 18px; padding: 1.3rem 1.5rem; position: relative; }
 .tl-card::before { content: ""; position: absolute; left: -1.2rem; top: 1.55rem; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
 .tl-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
-.tl-top h3, .paper h3, .proj h3, .tile h3 { font-family: 'Bricolage Grotesque', serif; font-weight: 600; font-size: 1.22rem; line-height: 1.25; letter-spacing: -0.01em; }
+.tl-top h3, .paper h3, .proj h3, .tile h3 { font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.22rem; line-height: 1.25; letter-spacing: -0.01em; }
 .tag { font-family: 'JetBrains Mono', monospace; font-size: 0.64rem; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.3rem 0.6rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
 .tl-company { color: var(--muted); font-size: 0.92rem; margin: 0.25rem 0 0.55rem; }
 .tl-desc { margin-bottom: 0.6rem; color: var(--ink); }
@@ -108,7 +108,7 @@ section { padding: 3.2rem 0; border-top: 1px solid var(--hair); }
 .proj-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; }
 .proj { background: var(--card); border: 1px solid var(--hair); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; }
 .proj img { width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block; }
-.proj-ph { aspect-ratio: 16/10; background: linear-gradient(135deg, var(--accent-soft), rgba(210, 98, 42, 0.35)); }
+.proj-ph { aspect-ratio: 16/10; background: linear-gradient(135deg, var(--accent-soft), rgba(235, 203, 0, 0.35)); }
 .proj-body { padding: 1.2rem 1.4rem 1.4rem; }
 .status { display: inline-flex; align-items: center; gap: 0.45rem; margin-bottom: 0.5rem; color: var(--accent); }
 .status i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
@@ -132,7 +132,7 @@ section { padding: 3.2rem 0; border-top: 1px solid var(--hair); }
 
 .contact .contact-p { color: var(--muted); max-width: 48ch; margin-bottom: 1.4rem; }
 footer { border-top: 1px solid var(--hair); margin-top: 2rem; padding: 2.2rem 1.5rem 2.8rem; text-align: center; }
-footer .logo { font-family: 'Bricolage Grotesque', serif; font-weight: 700; font-size: 1.2rem; }
+footer .logo { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.2rem; }
 footer .logo em { color: var(--accent); font-style: normal; }
 footer p { color: var(--muted); font-size: 0.86rem; margin-top: 0.5rem; }
 footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
@@ -170,12 +170,12 @@ footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
     </nav>
     <main>
         
-        <header class="hero hero-stacked" id="top">
+        <header class="hero hero-text-first" id="top">
             <div class="hero-text">
+                <div class="eyebrow-line mono">Portfolio</div>
+                <h1 class="hero-name-inline">Viamrsh Buyyani</h1>
+                <p class="hero-bio">I&#39;m currently pursuing a B. Tech in Computer Science &amp; Engineering at BMS College of Engineering in Bengaluru, India. Having lived and worked in diverse environments, including Doha and Qatar, I&#39;ve built robust applications that intersect AI, machine learning, and data analytics. Whether it&#39;s developing projects that optimize business processes or engage in inter-hostel sports tournaments, I thrive in roles that chal…</p>
                 
-                <h1 class="hero-name">Viamrsh<br>Buyyani</h1>
-                <p class="hero-tagline">Aspiring Computer Scientist with a passion for AI and Data <em>Analytics</em></p>
-                <p class="hero-bio">I&#39;m currently pursuing a B. Tech in Computer Science &amp; Engineering at BMS College of Engineering in Bengaluru, India. Having lived and worked in diverse environments, including Doha and Qatar, I&#39;ve built robust applications that intersect AI, machine learning, and data analytics. Whether it&#39;s developing projects that o…</p>
                 <div class="hero-cta"><a href="#education" class="btn btn-ghost">See my work</a></div>
                 
             </div>
